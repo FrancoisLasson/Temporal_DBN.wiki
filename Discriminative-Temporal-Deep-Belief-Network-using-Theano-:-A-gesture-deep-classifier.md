@@ -13,5 +13,6 @@ Our architecture is the following :
 **To launch the code :** 
 
 This library requires Theano and Numpy
+
 In a terminal, go to the main folder repository and launch the following command : python code/tdbn.py
 To change dataset, train or test model, see tdbn.py and more precisely, the main part.
