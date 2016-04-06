@@ -7,8 +7,9 @@ Robust generation of dynamical patterns in human motion by a deep belief nets
 In his study, Sukhbaatar uses TDBN to generate human gestures. In our case, TDBNs used for gesture recognition.
 To do that, we stacked a regressive layer on top of a TDBN, a new layer who is in charge of supervised criterion respect.
 
-Our architecture is the following : 
-
+Our architecture is the following :
+ 
+<img src="https://cloud.githubusercontent.com/assets/11289891/14319232/b5f4175e-fc10-11e5-93b2-558740b31c60.png" width="500">
 
 **To launch the code :** 
 
